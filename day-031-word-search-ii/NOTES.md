@@ -1,0 +1,11 @@
+# Day 031 — Word Search II
+
+**Problem.** Given an `m x n` board of lowercase letters and a list of words, return every word that can be formed by a path of adjacent (up/down/left/right) cells, each cell used at most once per word (LeetCode 212, Hard).**Approach.** Insert all words into a trie, then run one DFS from every board cell, walking down the trie as the path grows. A cell is visited in place (temporarily overwritten with `'#'`) and restored on backtrack, so no separate visited array is needed. Two optimisations make the hard version fast. First, a word is recorded and then erased from its trie node, so the same word can never be reported twice even if many paths spell it or it appears twice in the word list. Second, after a DFS returns, any trie node left with no children is pruned from its parent — once every word below a prefix is found, no future search ever descends that branch again. The trie itself is what makes this tractable: a naive per-word search repeats the same board walk for every word, while the trie shares the walk across all words with a common prefix.
+
+**Complexity.** O(W · L + m · n · 4^L) worst case, where W is the word count and L the longest word; in practice the trie prunes almost all dead branches at the first letter, and leaf pruning shrinks the trie as words are found. O(W · L) space for the trie.
+
+**Takeaways.**
+- The trie is doing two jobs at once: it is the dictionary *and* the search frontier — a DFS step is legal only if the next letter is a trie child, so dead branches die in O(1) instead of after a full word-length walk.
+- In-place marking with `'#'` plus restore-on-backtrack is the standard no-allocation visited trick; the subtlety is that the restore must happen even when the branch found a word — the `board[r][c] = ch` line runs after all four recursive calls, not inside a conditional.
+- Pruning found words out of the trie (both the word flag and dead leaf nodes) is what separates the accepted solution from the TLE one on large boards: without it, every DFS re-walks prefixes whose words are already collected.
+- The randomised oracle (300 small boards over a 3-letter alphabet, trie result vs a plain per-word DFS) is what pins the pruning down — pruning mutates the shared trie mid-search, so a wrong prune silently drops words that hand-picked cases rarely catch.
