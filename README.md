@@ -59,3 +59,4 @@ java TwoSum
 | 031 | Word Search II | Trie + backtracking DFS, in-place visited marking, found-word erasure + leaf pruning, oracle cross-check, O(W · L + m · n · 4^L) time |
 | 032 | Falling Squares | Segment tree, coordinate compression + lazy range chmax, half-open interval overlap, oracle cross-check, O(n log n) time |
 | 033 | Trapping Rain Water II | Graph traversal, min-heap boundary BFS (Dijkstra-style water level), oracle cross-check, O(mn log mn) time |
+| 034 | Super Egg Drop | Recursion & memoised DP, moves-flip DP (floors per move), oracle cross-check, O(k · m) time |
