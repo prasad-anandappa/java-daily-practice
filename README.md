@@ -61,3 +61,4 @@ java TwoSum
 | 033 | Trapping Rain Water II | Graph traversal, min-heap boundary BFS (Dijkstra-style water level), oracle cross-check, O(mn log mn) time |
 | 034 | Super Egg Drop | Recursion & memoised DP, moves-flip DP (floors per move), oracle cross-check, O(k · m) time |
 | 035 | Maximum Frequency Stack | Stack/queue, per-frequency stacks + HashMap freq, maxFreq tracking, oracle cross-check, O(1) amortised time |
+| 036 | Count of Range Sum | Sorting & binary search, prefix sums + merge-sort pair counting, O(n log n) time |
