@@ -63,3 +63,4 @@ java TwoSum
 | 035 | Maximum Frequency Stack | Stack/queue, per-frequency stacks + HashMap freq, maxFreq tracking, oracle cross-check, O(1) amortised time |
 | 036 | Count of Range Sum | Sorting & binary search, prefix sums + merge-sort pair counting, O(n log n) time |
 | 037 | Basic Calculator | Stack/queue, single-scan expression evaluation with scope stack (push on `(`, fold on `)`), unary minus as sign state, O(n) time O(d) space |
+| 038 | Longest Increasing Path in a Matrix | Recursion & memoised DP, DFS over the implicit smaller→larger DAG, brute-force oracle cross-check, O(mn) time |
