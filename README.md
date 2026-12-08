@@ -64,3 +64,4 @@ java TwoSum
 | 036 | Count of Range Sum | Sorting & binary search, prefix sums + merge-sort pair counting, O(n log n) time |
 | 037 | Basic Calculator | Stack/queue, single-scan expression evaluation with scope stack (push on `(`, fold on `)`), unary minus as sign state, O(n) time O(d) space |
 | 038 | Longest Increasing Path in a Matrix | Recursion & memoised DP, DFS over the implicit smaller→larger DAG, brute-force oracle cross-check, O(mn) time |
+| 039 | Shortest Path Visiting All Nodes | Graph traversal, multi-source BFS over (node, visited-mask) state, permutation + Floyd-Warshall oracle, O(n^2 * 2^n) time |
