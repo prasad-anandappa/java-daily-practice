@@ -66,3 +66,4 @@ java TwoSum
 | 038 | Longest Increasing Path in a Matrix | Recursion & memoised DP, DFS over the implicit smaller→larger DAG, brute-force oracle cross-check, O(mn) time |
 | 039 | Shortest Path Visiting All Nodes | Graph traversal, multi-source BFS over (node, visited-mask) state, permutation + Floyd-Warshall oracle, O(n^2 * 2^n) time |
 | 040 | Serialize and Deserialize Binary Tree | Binary tree, preorder codec with `#` null markers + shared-queue scan, level-order cross-check, malformed-input rejection, O(n) time |
+| 041 | Dining Philosophers | Java concurrency basics, waiter semaphore (N-1 permits) breaks circular wait + ReentrantLock forks, ownership + deadlock harness, O(1) per meal |
