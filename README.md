@@ -67,3 +67,4 @@ java TwoSum
 | 039 | Shortest Path Visiting All Nodes | Graph traversal, multi-source BFS over (node, visited-mask) state, permutation + Floyd-Warshall oracle, O(n^2 * 2^n) time |
 | 040 | Serialize and Deserialize Binary Tree | Binary tree, preorder codec with `#` null markers + shared-queue scan, level-order cross-check, malformed-input rejection, O(n) time |
 | 041 | Dining Philosophers | Java concurrency basics, waiter semaphore (N-1 permits) breaks circular wait + ReentrantLock forks, ownership + deadlock harness, O(1) per meal |
+| 042 | Design Skiplist | Collections internals, layered linked lists + geometric node heights, update[] predecessor splice, TreeMap oracle cross-check, expected O(log n) add/search/erase |
