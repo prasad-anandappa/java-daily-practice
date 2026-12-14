@@ -68,3 +68,4 @@ java TwoSum
 | 040 | Serialize and Deserialize Binary Tree | Binary tree, preorder codec with `#` null markers + shared-queue scan, level-order cross-check, malformed-input rejection, O(n) time |
 | 041 | Dining Philosophers | Java concurrency basics, waiter semaphore (N-1 permits) breaks circular wait + ReentrantLock forks, ownership + deadlock harness, O(1) per meal |
 | 042 | Design Skiplist | Collections internals, layered linked lists + geometric node heights, update[] predecessor splice, TreeMap oracle cross-check, expected O(log n) add/search/erase |
+| 043 | Substring with Concatenation of All Words | Arrays & strings, residue-class sliding windows over equal-length tokens + multiplicity maps, oracle cross-check, O(n) time |
