@@ -70,3 +70,4 @@ java TwoSum
 | 042 | Design Skiplist | Collections internals, layered linked lists + geometric node heights, update[] predecessor splice, TreeMap oracle cross-check, expected O(log n) add/search/erase |
 | 043 | Substring with Concatenation of All Words | Arrays & strings, residue-class sliding windows over equal-length tokens + multiplicity maps, oracle cross-check, O(n) time |
 | 044 | Subarrays with K Different Integers | HashMap/HashSet patterns, exactly(k) = atMost(k) − atMost(k−1) sliding windows + frequency map, oracle cross-check, O(n) time |
+| 045 | Minimum Window Subsequence | Two pointers / DP, latest-start-per-prefix state + right-to-left in-place update, oracle cross-check, O(\|s\| · \|t\|) time |
